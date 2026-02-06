@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SkorpioScanVerifier", "SkorpioScanVerifier\SkorpioScanVerifier.vcproj", "{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Datalogic WEC7 SDK (ARMv4I) = Debug|Datalogic WEC7 SDK (ARMv4I)
+		Debug|Windows CE 6 SDK (ARMV4I) = Debug|Windows CE 6 SDK (ARMV4I)
+		Debug|Windows Mobile 6 Professional SDK (ARMV4I) = Debug|Windows Mobile 6 Professional SDK (ARMV4I)
+		Release|Datalogic WEC7 SDK (ARMv4I) = Release|Datalogic WEC7 SDK (ARMv4I)
+		Release|Windows CE 6 SDK (ARMV4I) = Release|Windows CE 6 SDK (ARMV4I)
+		Release|Windows Mobile 6 Professional SDK (ARMV4I) = Release|Windows Mobile 6 Professional SDK (ARMV4I)
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Debug|Datalogic WEC7 SDK (ARMv4I).ActiveCfg = Debug|Datalogic WEC7 SDK (ARMv4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Debug|Datalogic WEC7 SDK (ARMv4I).Build.0 = Debug|Datalogic WEC7 SDK (ARMv4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Debug|Datalogic WEC7 SDK (ARMv4I).Deploy.0 = Debug|Datalogic WEC7 SDK (ARMv4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Debug|Windows CE 6 SDK (ARMV4I).ActiveCfg = Debug|Windows CE 6 SDK (ARMV4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Debug|Windows CE 6 SDK (ARMV4I).Build.0 = Debug|Windows CE 6 SDK (ARMV4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Debug|Windows CE 6 SDK (ARMV4I).Deploy.0 = Debug|Windows CE 6 SDK (ARMV4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Debug|Windows Mobile 6 Professional SDK (ARMV4I).ActiveCfg = Debug|Windows Mobile 6 Professional SDK (ARMV4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Debug|Windows Mobile 6 Professional SDK (ARMV4I).Build.0 = Debug|Windows Mobile 6 Professional SDK (ARMV4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Debug|Windows Mobile 6 Professional SDK (ARMV4I).Deploy.0 = Debug|Windows Mobile 6 Professional SDK (ARMV4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Release|Datalogic WEC7 SDK (ARMv4I).ActiveCfg = Release|Datalogic WEC7 SDK (ARMv4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Release|Datalogic WEC7 SDK (ARMv4I).Build.0 = Release|Datalogic WEC7 SDK (ARMv4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Release|Datalogic WEC7 SDK (ARMv4I).Deploy.0 = Release|Datalogic WEC7 SDK (ARMv4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Release|Windows CE 6 SDK (ARMV4I).ActiveCfg = Release|Windows CE 6 SDK (ARMV4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Release|Windows CE 6 SDK (ARMV4I).Build.0 = Release|Windows CE 6 SDK (ARMV4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Release|Windows CE 6 SDK (ARMV4I).Deploy.0 = Release|Windows CE 6 SDK (ARMV4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Release|Windows Mobile 6 Professional SDK (ARMV4I).ActiveCfg = Release|Windows Mobile 6 Professional SDK (ARMV4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Release|Windows Mobile 6 Professional SDK (ARMV4I).Build.0 = Release|Windows Mobile 6 Professional SDK (ARMV4I)
+		{3FFD5605-EF4C-4185-A1F8-1E7674E6ABFB}.Release|Windows Mobile 6 Professional SDK (ARMV4I).Deploy.0 = Release|Windows Mobile 6 Professional SDK (ARMV4I)
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
